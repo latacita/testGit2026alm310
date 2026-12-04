@@ -35,3 +35,9 @@
 (19)   merge --no-ff DatosPersonales conflicto en la bitacora de nuevo, esta vez current changes
 (20)   edit 
        add + commit "Paso 20"      bitacora.txt
+(21)   tag FusionTerminada       
+(22)   push origin master            conflicto, hago pull, cambios en DatosPrueba, current changes, add y commit, y ahora funciona el push
+       push origin --tags
+(23)   edit 
+       add + commit "Paso 23"
+       push origin master
