@@ -18,3 +18,15 @@
 (08)   edit herramientas.txt        no existía, se crea
 (09)   edit                         bitacora.txt
        add + commit "Paso 09"       herramientas.txt, bitacora.txt (conflicto, contenido nuevo)
+(10)   edit                         herramientas.txt
+(11)   stash
+       checkout master
+(12)   push origin DatosPersonales 
+(13)   edit                         tendría que ser recursiva, las ramas divergen en este punto
+(14)   edit                         bitacora.txt
+       add + commit "Paso 14"
+(15)   checkout Herramientas
+(16)   stash pop
+       edit                         bitacora.txt
+       add                          herramientas.txt y bitacora.txt
+       commit "Paso 16"
