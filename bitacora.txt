@@ -25,3 +25,8 @@
 (13)   edit                         tendría que ser recursiva, las ramas divergen en este punto
 (14)   edit                         bitacora.txt
        add + commit "Paso 14"
+(15)   checkout Herramientas
+(16)   stash pop
+       edit                         bitacora.txt
+       add                          herramientas.txt y bitacora.txt
+       commit "Paso 16"
