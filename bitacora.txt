@@ -1,8 +1,14 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): López Martín, Alejandro              %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(01)   clone                        
+(02)   branch DatosPersonales
+       checkout DatosPersonales
+(03)   edit                         DatosPrueba.txt
+(04)   edit                         bitacora.txt
+(05)   add + commit "Paso 05"       DatosPrueba.txt y bitacora.txt 
