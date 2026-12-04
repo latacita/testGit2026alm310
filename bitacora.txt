@@ -30,3 +30,8 @@
        edit                         bitacora.txt
        add                          herramientas.txt y bitacora.txt
        commit "Paso 16"
+(17)   checkout master
+(18)   merge --no-ff Herramientas  conflicto en la bitacora, nos quedamos con la que mas pasos tiene (incoming changes)
+(19)   merge --no-ff DatosPersonales conflicto en la bitacora de nuevo, esta vez current changes
+(20)   edit 
+       add + commit "Paso 20"      bitacora.txt
